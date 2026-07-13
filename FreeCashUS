@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Reward Opportunities Online</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .container {
+      background: #ffffff;
+      max-width: 600px;
+      width: 100%;
+      padding: 45px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+    }
+
+    .badge {
+      display: inline-block;
+      background: #dcfce7;
+      color: #166534;
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      color: #111827;
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    p {
+      color: #4b5563;
+      line-height: 1.7;
+      margin-bottom: 25px;
+    }
+
+    .features {
+      text-align: left;
+      margin-bottom: 35px;
+    }
+
+    .features p {
+      margin-bottom: 12px;
+      color: #111827;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background: #16a34a;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 16px 32px;
+      border-radius: 10px;
+      font-size: 18px;
+      font-weight: bold;
+      transition: transform 0.2s ease;
+    }
+
+    .cta-button:hover {
+      transform: translateY(-2px);
+    }
+
+    .small-text {
+      margin-top: 20px;
+      font-size: 13px;
+      color: #6b7280;
+    }
+  </style>
+
+</head>
+<body>
+
+<div class="container">
+
+  <div class="badge">Free to Join</div>
+
+  <h1>Explore Reward Apps & Online Opportunities</h1>
+
+  <p>
+    Discover platforms where users can complete offers, try apps,
+    and participate in activities that provide rewards and incentives.
+  </p>
+
+  <div class="features">
+    <p>✓ Free account registration</p>
+    <p>✓ Discover games and app offers</p>
+    <p>✓ Multiple reward options available</p>
+    <p>✓ Get started in under a minute</p>
+  </div>
+
+<a class="cta-button"
+  href="https://track.cba4b.com//tr?offer_id=1148&aff_id=1034">
+Get Started </a>
+
+  <p class="small-text">
+    Click the button above to learn more and get started.
+  </p>
+
+</div>
+
+</body>
+</html>
